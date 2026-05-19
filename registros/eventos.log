@@ -1,0 +1,19 @@
+[2026-05-18 22:53:27] Dato recibido | Residente: Ana Torres | Tipo de dato: pulso | Valor: 78 bpm | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Dato normal | Residente: Ana Torres | No se generó alerta.
+[2026-05-18 22:53:27] Dato recibido | Residente: Ana Torres | Tipo de dato: temperatura_corporal | Valor: 36.7 °C | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Dato normal | Residente: Ana Torres | No se generó alerta.
+[2026-05-18 22:53:27] Dato recibido | Residente: Luis Cárdenas | Tipo de dato: pulso | Valor: 128 bpm | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Alerta generada | Residente: Luis Cárdenas | [CRÍTICA] Pulso cardíaco anormal | El residente presenta un pulso elevado de 128 bpm. | Estado: ABIERTA | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Actuador local activado por alerta crítica | Pulso cardíaco anormal
+[2026-05-18 22:53:27] Dato recibido | Residente: Luis Cárdenas | Tipo de dato: caida | Valor: True evento | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Alerta generada | Residente: Luis Cárdenas | [CRÍTICA] Caída detectada | El sistema detectó una posible caída del residente. | Estado: ABIERTA | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Actuador local activado por alerta crítica | Caída detectada
+[2026-05-18 22:53:27] Dato recibido | Residente: María López | Tipo de dato: movimiento | Valor: normal estado | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Dato normal | Residente: María López | No se generó alerta.
+[2026-05-18 22:53:27] Dato recibido | Residente: María López | Tipo de dato: boton_emergencia | Valor: True evento | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Alerta generada | Residente: María López | [CRÍTICA] Botón de emergencia presionado | El residente solicitó asistencia inmediata. | Estado: ABIERTA | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Actuador local activado por alerta crítica | Botón de emergencia presionado
+[2026-05-18 22:53:27] Dato recibido | Residente: Ana Torres | Tipo de dato: temperatura_corporal | Valor: 38.4 °C | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Alerta generada | Residente: Ana Torres | [MEDIA] Temperatura corporal elevada | El residente presenta temperatura de 38.4 °C. | Estado: ABIERTA | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Dato recibido | Residente: Luis Cárdenas | Tipo de dato: movimiento | Valor: sin_movimiento estado | Fecha: 2026-05-18 22:53:27
+[2026-05-18 22:53:27] Alerta generada | Residente: Luis Cárdenas | [MEDIA] Ausencia de movimiento | No se detecta movimiento del residente durante un periodo prolongado. | Estado: ABIERTA | Fecha: 2026-05-18 22:53:27
